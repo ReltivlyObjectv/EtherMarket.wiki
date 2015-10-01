@@ -7,5 +7,5 @@ To install:
 * 4. Enter your database information and change any settings that you'd like. 
 * 5. Reboot the server. 
 
-If you've entered in your database settings correctly and the specified user has permissions to create and modify tables, then you should be able to create and use shops now. To learn how to fine-tune the plugin, read about the plugin's permissions and the config.yml
+If you've entered in your database settings correctly and the specified user has permissions to create and modify tables, then you should be able to create and use shops now. To learn how to fine-tune the plugin, read about the plugin's permissions and the [config.yml.](https://github.com/Penguinchao/EtherMarket/wiki/Config.yml)
 
