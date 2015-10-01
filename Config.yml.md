@@ -1,25 +1,20 @@
 #Database Login Information
-mysqlHostName: localhost
-mysqlPort: 3306
-mysqlUsername: root
-mysqlPassword:
-mysqlDatabase: EtherMarket
+Setting | Default Value
+--- | ---
+mysqlHostName | localhost
+mysqlPort | 3306
+mysqlUsername | root
+mysqlPassword |
+mysqlDatabase | EtherMarket
 
-#Debug
-Only enable this if you are planning to submit a bug report, because it will flood your console and make it unusable for day-to-day activities
-debugenabled: false
+Setting | Default Value | Use 
+--- | --- |
+debugenabled | false | Enables logging during essentially every step of the plugin's functions. Only enable this if you are planning to submit a bug report, because it will flood your console and make it unusable for day-to-day activities.
+item-receipt | true | Adds some novelty to special items that were bought by allowing players to see who they bought their items from.
+item-receipt-text | Purchased from | The text that appears on the lines before the seller's name when item-receipt is true.
+log-transactions | true | If enabled, the plugin will log every transaction in the database. This will assist in tracing transactions as well as allowing web portals to show statistics.
+sign-header | [Shop] | This is what must be typed on the top line of a sign for it to be considered a shop. Changing the sign header WILL cause problems if shops and ATMs have been created
 
-#Item Receipt
-Adds some novelty to special items that were bought by allowing players to see who they bought their items from.
-item-receipt: true
-item-receipt-text: Purchased from
-#Logging
-If enabled, the plugin will log every transaction in the database. This will assist in tracing transactions as well as allowing web portals to show statistics.
-log-transactions: true
-
-#Data
-This is what must be typed on the top line of a sign for it to be considered a shop. Changing the sign header WILL cause problems if shops and ATMs have been created
-sign-header: [Shop]
 
 #Messages
 These will be sent to the player when certain actions are taken. You can change what is sent by modifying these variables
