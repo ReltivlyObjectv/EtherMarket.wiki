@@ -1,1 +1,2 @@
-//TODO
+If you want to destroy a shop that you own (or you are an admin and want to destroy someone else's shop), you just need to crouch, then destroy the block once to attempt shop destruction, then destroy it again to confirm. If the shop has any items in it, they will be added to your inventory, and any items that do not fit will be dropped on the ground.
+![](http://i.imgur.com/2YCWVLL.png)
