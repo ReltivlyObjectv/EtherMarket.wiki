@@ -35,5 +35,5 @@ sign-header | [Shop] | This is what must be typed on the top line of a sign for 
 | not-exist | This shop does not exist. |
 | invalid-item | You cannot sell this. |
 | attached-shop | That block is attached to a shop. |
-| syntax-setstock | /ethermarket setstock <number> |
+| syntax-setstock | /ethermarket setstock `<number>` |
 | look-at-sign | You must be looking at a shop to use this command. |
