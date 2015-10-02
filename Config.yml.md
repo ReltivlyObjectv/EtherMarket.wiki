@@ -4,7 +4,7 @@ Setting | Default Value
 mysqlHostName | localhost
 mysqlPort | 3306
 mysqlUsername | root
-mysqlPassword |
+mysqlPassword | `''`
 mysqlDatabase | EtherMarket
 #General Settings
 Setting | Default Value | Use 
