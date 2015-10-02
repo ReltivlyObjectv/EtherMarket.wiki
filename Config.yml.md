@@ -24,10 +24,6 @@ sign-header | [Shop] | This is what must be typed on the top line of a sign for 
 | destroy-again | Destroy the sign again to confirm destruction.
 | destroy-success | Shop destroyed!
 | stock-success | Shop stock adjusted!
-
-Error Messages:
-| Setting | Default Value |
-| ---- | ---- |
 | already-making-shop | Finish making your other shop before attempting to create another one. |
 | finish-other-shop | Finish making your shop before conducting a transaction. |
 | incorrect-syntax | The buyline was written incorrectly. Please try again. |
