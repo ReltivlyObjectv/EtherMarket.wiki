@@ -37,3 +37,30 @@ sign-header | [Shop] | This is what must be typed on the top line of a sign for 
 | attached-shop | That block is attached to a shop. |
 | syntax-setstock | /ethermarket setstock `<number>` |
 | look-at-sign | You must be looking at a shop to use this command. |
+#Enchantments
+| Enchantment Name | User-Friendly Name |
+| ARROW_DAMAGE | Power
+| ARROW_FIRE | Flame
+| ARROW_INFINITE | Infinity
+| ARROW_KNOCKBACK | Punch
+| DAMAGE_ALL | Sharpness
+| DAMAGE_ARTHROPODS | Bane of Arthropods
+| DAMAGE_UNDEAD | Smite
+| DEPTH_STRIDER | Depth Strider
+| DIG_SPEED | Efficiency
+| DURABILITY | Unbreaking
+| FIRE_ASPECT | Fire Aspect
+| KNOCKBACK | Knockback
+| LOOT_BONUS_BLOCKS | Fortune
+| LOOT_BONUS_MOBS | Looting
+| LUCK | Luck of the Sea
+| LURE | Lure
+| OXYGEN | Respiration
+| PROTECTION_ENVIRONMENTAL | Protection
+| PROTECTION_EXPLOSIONS | Blast Protection
+| PROTECTION_FALL | Feather Falling
+| PROTECTION_FIRE | Fire Protection
+| PROTECTION_PROJECTILE | Projectile Protection
+| SILK_TOUCH | Silk Touch
+| THORNS | Thorns
+| WATER_WORKER | Aqua Affinity
