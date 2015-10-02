@@ -21,7 +21,7 @@ These will be sent to the player when certain actions are taken. You can change 
 
 Success Messages:
 Setting | Default Value
---- | ---
+| --- | --- |
 begin-making-shop | Hit the shop with the item you want to sell.
 shop-established | Shop has been established!
 destroy-again | Destroy the sign again to confirm destruction.
