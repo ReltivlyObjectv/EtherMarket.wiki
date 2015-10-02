@@ -29,8 +29,8 @@ Success Messages:
 | stock-success | Shop stock adjusted!
 
 Error Messages:
-| Setting | Default Value
-| --- | ---
+| Setting | Default Value |
+| --- | --- |
 | already-making-shop | Finish making your other shop before attempting to create another one. |
 | finish-other-shop | Finish making your shop before conducting a transaction. |
 | incorrect-syntax | The buyline was written incorrectly. Please try again. |
