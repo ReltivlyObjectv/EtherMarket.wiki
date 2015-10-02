@@ -17,9 +17,6 @@ sign-header | [Shop] | This is what must be typed on the top line of a sign for 
 
 
 #Messages
-These will be sent to the player when certain actions are taken. You can change what is sent by modifying these variables
-
-Success Messages:
 | Setting | Default Value
 | --- | --- |
 | begin-making-shop | Hit the shop with the item you want to sell.
