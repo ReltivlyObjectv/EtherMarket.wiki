@@ -8,7 +8,7 @@ mysqlPassword |
 mysqlDatabase | EtherMarket
 
 Setting | Default Value | Use 
---- | --- |
+--- | --- | ---
 debugenabled | false | Enables logging during essentially every step of the plugin's functions. Only enable this if you are planning to submit a bug report, because it will flood your console and make it unusable for day-to-day activities.
 item-receipt | true | Adds some novelty to special items that were bought by allowing players to see who they bought their items from.
 item-receipt-text | Purchased from | The text that appears on the lines before the seller's name when item-receipt is true.
