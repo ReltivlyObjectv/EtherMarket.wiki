@@ -6,6 +6,6 @@
 * 5. Enter your database information and change any settings that you'd like. 
 * 6. Reboot the server. 
 
-If you've entered in your database settings correctly and the specified user has permissions to create and modify tables, then you should be able to create and use shops now. To learn how to fine-tune the plugin, read about the plugin's [permissions](https://github.com/Penguinchao/EtherMarket/wiki/Permissions) and the [config.yml](https://github.com/Penguinchao/EtherMarket/wiki/Config.yml).
+If you've entered in your database settings correctly and the specified SQL user has permissions to create and modify tables in the database, then you should be able to create and use shops now. To learn how to fine-tune the plugin, read about the plugin's [permissions](https://github.com/Penguinchao/EtherMarket/wiki/Permissions) and the [config.yml](https://github.com/Penguinchao/EtherMarket/wiki/Config.yml).
 
 Enchantments are defined in the config, so that if you are running a Forge/Bukkit modification that adds an enchantment, you can define them here and have them appear normal to the user.
