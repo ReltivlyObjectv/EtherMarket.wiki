@@ -13,7 +13,7 @@ debugenabled | false | Enables logging during essentially every step of the plug
 item-receipt | true | Adds some novelty to special items that were bought by allowing players to see who they bought their items from.
 item-receipt-text | Purchased from | The text that appears on the lines before the seller's name when item-receipt is true.
 log-transactions | true | If enabled, the plugin will log every transaction in the database. This will assist in tracing transactions as well as allowing web portals to show statistics.
-sign-header | [Shop] | This is what must be typed on the top line of a sign for it to be considered a shop. Changing the sign header WILL cause problems if shops and ATMs have been created
+sign-header | [Shop] | This is what must be typed on the top line of a sign for it to be considered a shop. Changing the sign header WILL cause problems if shops have been created
 
 
 #Messages
