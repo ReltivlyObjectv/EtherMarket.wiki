@@ -1,4 +1,9 @@
-### Unsupported Errors
+## Basic Troubleshooting:
+If you see a Java error, ask the following before submitting a ticket:
+1) Is your version of Vault supported?
+2) Does the plugin have the correct SQL credentials?
+3) Have you done anything that creates an unsupported error?
+### Unsupported Errors:
 The sections below contain a list of things that you should never do while using EtherMarket. If you disregard this page and do these anyway, I will do my best to help you, but you may create a problem that is difficult to fix. I've provided known fixes to these problems here as well.
 ## Use WorldEdit on a ShopSign
 EtherMarket is built to perform checks on signs that have the shop header, so if you bypass all the destruction checks with WorldEdit, you can have the shop exist in the database, but not in the physical world. If a shop is ever created in this location again, you can run in to the problem of having two shops in the same location; if this happens, see the generic fix section below.
