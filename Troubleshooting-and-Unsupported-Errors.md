@@ -1,4 +1,4 @@
-## Basic Troubleshooting:
+## Basic Troubleshooting
 If you see a Java error, ask the following before submitting a ticket:
 1) Is your version of Vault supported?
 2) Does the plugin have the correct SQL credentials?
